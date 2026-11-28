@@ -24,12 +24,19 @@ Pemicunya ada dua: push ke main dan pull_request. Workflow punya satu job bernam
 Jika sintaks salah, step 3 gagal dan check berwarna merah.
 
 ## Bukti
+## Bukti
 1. Run hijau di tab Actions
+
    ![Run hijau](bukti/1-run-hijau.png)
+
 2. Pull Request dengan check gagal (merah)
+
    ![PR merah](bukti/2-pr-merah.png)
+
 3. Badge status di README
+
    ![Badge](bukti/3-badge.png)
+
 
 Tautan Pull Request (sudah hijau dan di-merge): https://github.com/sevthreeanasamosir-max/tugas_ci_cd_minggu11/pull/1
 
@@ -55,3 +62,15 @@ Lewat Pull Request uji-gagal, aku melihat sendiri check berubah merah saat file 
 Untuk proyek berikutnya, terutama yang dikerjakan bersama, 
 kebiasaan ini menghemat waktu dan menjaga file konfigurasi tetap benar tanpa kerja tambahan.
 # tugas_ci_cd_minggu11
+## Bukti
+1. Run hijau di tab Actions
+
+   ![Run hijau](bukti/1-run-hijau.png)
+
+2. Pull Request dengan check gagal (merah)
+
+   ![PR merah](bukti/2-pr-merah.png)
+
+3. Badge status di README
+
+   ![Badge](bukti/3-badge.png)
